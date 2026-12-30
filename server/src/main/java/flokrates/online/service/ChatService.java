@@ -6,6 +6,7 @@ import flokrates.online.repository.MessageRepo;
 import flokrates.online.repository.NetworkRepo;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -25,7 +26,12 @@ public class ChatService {
     }
 
     public List<Chat> getAllChats() {
-        return chatRepo.findAll();
+        return chatRepo.findAll(
+                Sort.by(
+                        Sort.Order.asc("chatNumber"),
+                        Sort.Order.asc("chatId")
+                )
+        );
     }
 
     public Optional<Chat> getChatById(Integer id) {
