@@ -24,7 +24,7 @@ import {
   selectDraftsByLanguage,
   selectPublishedChatsByLanguage,
   setSelectedChat,
-} from '../../store/chatsSclice';
+} from '../../store/chatsSlice';
 import {
   deleteReference,
   fetchRefsByChat,

@@ -8,7 +8,7 @@ import { useEffect, useState } from 'react';
 
 import type { AppDispatch } from '../../store/store';
 import { Menu } from 'lucide-react';
-import { setSelectedChat } from '../../store/chatsSclice';
+import { setSelectedChat } from '../../store/chatsSlice';
 
 //import { selectLanguage, setLanguage } from '../../store/languageSlice';
 

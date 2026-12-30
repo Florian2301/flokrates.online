@@ -6,7 +6,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { Chat } from '../../types/Chats';
 import React from 'react';
 import { fetchMessagesForChat } from '../../store/messagesSlice';
-import { setSelectedChat } from '../../store/chatsSclice';
+import { setSelectedChat } from '../../store/chatsSlice';
 
 type Props = {
   chats: Chat[];

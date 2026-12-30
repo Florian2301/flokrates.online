@@ -4,7 +4,7 @@ import {
   fetchChatsWithCounts,
   selectChatsLoaded,
   selectPublishedChatsByLanguage,
-} from '../../store/chatsSclice';
+} from '../../store/chatsSlice';
 import { useDispatch, useSelector } from 'react-redux';
 
 import { ChatListTable } from './ChatListTable';

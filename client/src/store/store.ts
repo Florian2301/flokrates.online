@@ -1,6 +1,6 @@
 import aboutsReducer from './aboutSlice';
 import authReducer from './authSlice';
-import chatsReducer from './chatsSclice';
+import chatsReducer from './chatsSlice';
 import commentsReducer from './commentsSlice';
 import { configureStore } from '@reduxjs/toolkit';
 import languageReducer from './languageSlice';

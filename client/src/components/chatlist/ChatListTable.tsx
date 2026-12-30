@@ -8,7 +8,7 @@ import { Chat } from '../../types/Chats';
 import { Info } from 'lucide-react';
 import { fetchMessagesForChat } from '../../store/messagesSlice';
 import { selectLanguage } from '../../store/languageSlice';
-import { setSelectedChat } from '../../store/chatsSclice';
+import { setSelectedChat } from '../../store/chatsSlice';
 import { useNavigate } from 'react-router-dom';
 
 type Props = {
