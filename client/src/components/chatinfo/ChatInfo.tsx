@@ -2,7 +2,6 @@ import './ChatInfo.css';
 
 import { AppDispatch, RootState } from '../../store/store';
 import {
-  BookOpenCheck,
   BrushCleaning,
   FileText,
   PencilLine,
